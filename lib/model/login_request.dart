@@ -1,10 +1,10 @@
 
 class LoginRequest {
-  final String usernameOrEmail;
+  final String email;
   final String password;
 
   LoginRequest({
-    required this.usernameOrEmail,
+    required this.email,
     required this.password,
   });
 
