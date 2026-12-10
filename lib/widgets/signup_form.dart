@@ -1,0 +1,99 @@
+import 'package:flutter/material.dart';
+
+class SignupForm extends StatefulWidget{
+  const SignupForm({super.key});
+
+  @override
+  State<StatefulWidget> createState() => _SignupFormState();
+
+}
+
+class _SignupFormState extends State<SignupForm> {
+  String titleName= '';
+  String titleEmail = '';
+  String phoneNumber = '';
+  String password = '';
+  bool _isPasswordHidden = true;
+
+
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+        width: 400,
+        height: 500,
+        child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.start,
+            children: [
+                Padding(padding: EdgeInsets.all(30) ),
+                Text('Email',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
+                TextField(
+                    
+                    decoration: InputDecoration(
+                        hintText: 'example@gmail.com',
+
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30),
+                            borderSide: BorderSide.none,
+                        ),
+
+                        filled: true,
+                        fillColor: Colors.greenAccent,
+                    ),
+                    onChanged: (value) {
+                        setState(() {
+                            titleEmail = value;
+                        });
+                    },
+                ),
+
+                SizedBox(height: 20,),
+
+                Text('Password',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
+                TextField(
+                    obscureText: _isPasswordHidden,
+                    decoration: InputDecoration(
+                        hintText: 'Input your password',
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30),
+                            borderSide: BorderSide.none,
+                        ),
+
+                        filled: true,
+                        fillColor: Colors.greenAccent,
+
+                        suffixIcon: IconButton(
+                            onPressed: () {
+                                setState(() {
+                                  _isPasswordHidden =  !_isPasswordHidden;
+                                });
+                            }, 
+                            icon: Icon( _isPasswordHidden ? Icons.visibility_off : Icons.visibility,),
+                        ),
+
+                    ),
+                    onChanged: (value) {
+                        setState(() {
+                            titlePassword = value;
+                        });
+                    },
+                ),
+
+    ) ;    
+  }
+}
