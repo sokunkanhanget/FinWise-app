@@ -9,10 +9,24 @@ class LoginForm extends StatefulWidget{
 }
 
 class _LoginFormState extends State<LoginForm> {
-  @override
-  Widget build(BuildContext context) {
+    
     String titleEmail = '';
     String titlePassword = '';
+    bool _isPasswordHidden = true;
+
+    void loginPressed() {
+
+    }
+
+    void signupPressed() {
+
+    }
+
+    void forgetPasswordPressed() {}
+    
+
+  @override
+  Widget build(BuildContext context) {
 
     return Container(
         width: 400,
@@ -22,10 +36,26 @@ class _LoginFormState extends State<LoginForm> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
                 Padding(padding: EdgeInsets.all(30) ),
+                Text('Email',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
                 TextField(
+                    
                     decoration: InputDecoration(
-                        labelText: 'Email',
-                        hintText: 'Input your email'
+                        hintText: 'example@gmail.com',
+
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30),
+                            borderSide: BorderSide.none,
+                        ),
+
+                        filled: true,
+                        fillColor: Colors.greenAccent,
                     ),
                     onChanged: (value) {
                         setState(() {
@@ -36,20 +66,100 @@ class _LoginFormState extends State<LoginForm> {
 
                 SizedBox(height: 20,),
 
+                Text('Password',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
                 TextField(
-                    obscureText: true,
+                    obscureText: _isPasswordHidden,
                     decoration: InputDecoration(
-                        labelText: 'Password',
                         hintText: 'Input your password',
-                        labelStyle: TextStyle(
-                           backgroundColor: Colors.green, 
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30),
+                            borderSide: BorderSide.none,
                         ),
+
+                        filled: true,
+                        fillColor: Colors.greenAccent,
+
+                        suffixIcon: IconButton(
+                            onPressed: () {
+                                setState(() {
+                                  _isPasswordHidden =  !_isPasswordHidden;
+                                });
+                            }, 
+                            icon: Icon( _isPasswordHidden ? Icons.visibility_off : Icons.visibility,),
+                        ),
+
                     ),
                     onChanged: (value) {
                         setState(() {
                             titlePassword = value;
                         });
                     },
+                ),
+
+                SizedBox(height: 20,),
+                Column(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    mainAxisAlignment: MainAxisAlignment.start,
+                    children: [
+                        Padding(padding: EdgeInsets.only(left: 500, top: 20)),
+                        
+                        ElevatedButton(
+                            onPressed: loginPressed, 
+                            style: ElevatedButton.styleFrom(
+                                backgroundColor: Colors.lightGreen,
+
+                            ),
+                            child: Text('Log In',
+                                style: TextStyle(
+                                    fontSize: 25,
+                                    fontWeight: FontWeight.w400,
+                                    color: Colors.black,
+                                    
+                                ),
+                            
+                            )
+                        ),
+                        SizedBox(height: 15,),
+
+                        TextButton(
+                            onPressed: forgetPasswordPressed, 
+                            child: Text('Forget Password?',
+                                style: TextStyle(
+                                    fontSize: 20,
+                                    color: Colors.grey,
+
+                                   
+                                ),
+                            )
+                        ),
+
+                        SizedBox(height: 15,),
+
+                        SizedBox(
+                            width: 200,
+                            height: 50,
+                            child: ElevatedButton(
+                                onPressed: signupPressed, 
+                                style: ElevatedButton.styleFrom(
+                                    backgroundColor: Colors.grey
+                                ),
+                                child: Text('Sign Up',
+                                    style: TextStyle(
+                                        fontSize: 25,
+                                        fontWeight: FontWeight.w400,
+                                        color: Colors.black,
+                                    ),
+                                )
+                            ),
+                        )
+                    ],
                 ),
 
             ],
