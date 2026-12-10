@@ -12,10 +12,8 @@ class _SignupFormState extends State<SignupForm> {
   String titleName= '';
   String titleEmail = '';
   String phoneNumber = '';
-  String password = '';
+  String titlePassword = '';
   bool _isPasswordHidden = true;
-
-
 
   @override
   Widget build(BuildContext context) {
@@ -27,6 +25,52 @@ class _SignupFormState extends State<SignupForm> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
                 Padding(padding: EdgeInsets.all(30) ),
+                Text('Full Name',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
+                TextField(
+                  decoration: InputDecoration(
+                    hintText: 'Full Name',
+                    border: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(30),
+                      borderSide: BorderSide.none,
+                    ),
+
+                    filled: true,
+                    fillColor: Colors.greenAccent,
+
+                  ),
+                ),
+                SizedBox(height: 20,),
+
+                Text('Phone Number',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                SizedBox(height: 8,),
+                TextField(
+                  decoration: InputDecoration(
+                    hintText: '0xx xxx xxx',
+                    border: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(30),
+                      borderSide: BorderSide.none,
+                    ),
+
+                    filled: true,
+                    fillColor: Colors.greenAccent,
+
+                  ),
+                ),
+                
+
                 Text('Email',
                     style: TextStyle(
                         fontSize: 22,
@@ -94,6 +138,10 @@ class _SignupFormState extends State<SignupForm> {
                     },
                 ),
 
-    ) ;    
+                SizedBox(height: 20,),
+            
+            ],
+        ),
+    );
   }
 }
