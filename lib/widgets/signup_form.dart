@@ -83,7 +83,6 @@ class _SignupFormState extends State<SignupForm> {
                     
                     decoration: InputDecoration(
                         hintText: 'example@gmail.com',
-
                         border: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(30),
                             borderSide: BorderSide.none,
@@ -136,6 +135,57 @@ class _SignupFormState extends State<SignupForm> {
                             titlePassword = value;
                         });
                     },
+                ),
+                Text('Confirm Password',
+                    style: TextStyle(
+                        fontSize: 22,
+                        color: Colors.black,
+                        fontWeight: FontWeight.bold,
+                    ),
+                ),
+                TextField(
+                    obscureText: _isPasswordHidden,
+                    decoration: InputDecoration(
+                        hintText: 'Confirm Your Password',
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30),
+                            borderSide: BorderSide.none,
+                        ),
+
+                        filled: true,
+                        fillColor: Colors.greenAccent,
+
+                        suffixIcon: IconButton(
+                            onPressed: () {
+                                setState(() {
+                                  _isPasswordHidden =  !_isPasswordHidden;
+                                });
+                            }, 
+                            icon: Icon( _isPasswordHidden ? Icons.visibility_off : Icons.visibility,),
+                        ),
+
+                    ),
+                    onChanged: (value) {
+                        setState(() {
+                            titlePassword = value;
+                        });
+                    },
+                ),
+                SizedBox(height: 10,),
+
+                SizedBox(
+                  width: 200,
+                  height: 50,
+                  child: ElevatedButton(
+                    onPressed: () {
+
+                    }, 
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.green,
+                    ),
+                    child: Text('Sign Up')
+                  ),
+
                 ),
 
                 SizedBox(height: 20,),

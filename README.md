@@ -1,4 +1,3 @@
-
 # FinWise
 
 FinWise is a cross-platform Flutter application designed to help users manage their money in and out. It provides an organized way to record income and expenses, understand spending habits, and build healthier financial habits.
@@ -15,20 +14,17 @@ The planned application experience includes:
 - Provide useful insights for better money management
 - Secure sign-up, login, and password recovery
 
-The project currently includes the initial login and sign-up interface, including email, password, full-name, and phone-number fields.
-
 ## Built With
 
 - [Flutter](https://flutter.dev/)
 - [Dart](https://dart.dev/)
 - Material Design
 
-## Getting Started
-
-### Prerequisites
+## Prerequisites
 
 - Flutter SDK
 - Dart SDK
+<<<<<<< HEAD
 - A supported IDE, such as VS Code or Android Studio
 - An Android, iOS, web, or desktop development target
 
@@ -44,3 +40,5 @@ android/                    # Android platform project
 web/                        # Web platform project
 ```
 
+=======
+>>>>>>> 0b7e5f9 (add one more widget and add more input)
