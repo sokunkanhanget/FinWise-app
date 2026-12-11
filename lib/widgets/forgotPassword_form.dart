@@ -9,6 +9,9 @@ class ForgotpasswordForm extends StatefulWidget {
 
 class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
 
+  void nextStepPressed() {
+
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -58,10 +61,17 @@ class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
           SizedBox(
             width: 200,
             height: 50,
-
             child: ElevatedButton(
-              onPressed: onPressed, 
-              child: Text('Next')
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.greenAccent,
+              ),
+              onPressed: nextStepPressed, 
+              child: Text('Next Step',
+                style: TextStyle(
+                  fontSize: 24,
+                  color: Colors.black,
+                ),
+              )
             ),
           )
           
