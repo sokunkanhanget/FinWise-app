@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../widgets/signup_form.dart';
 import '../widgets/forgotPassword_form.dart';
 import '../screen/login_screen.dart';
+import '../screen/signup_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
 
@@ -17,7 +18,7 @@ class WelcomeScreen extends StatelessWidget {
   void signupPressed(BuildContext context) {
     Navigator.push(
       context, 
-      MaterialPageRoute(builder: (context) => const SignupForm())
+      MaterialPageRoute(builder: (context) => const SignupScreen())
     );
   }
 

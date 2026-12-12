@@ -19,7 +19,7 @@ class _SignupFormState extends State<SignupForm> {
   Widget build(BuildContext context) {
     return Container(
         width: 400,
-        height: 500,
+        height: 900,
         child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisAlignment: MainAxisAlignment.start,
@@ -136,6 +136,8 @@ class _SignupFormState extends State<SignupForm> {
                         });
                     },
                 ),
+                SizedBox(height: 8,),
+
                 Text('Confirm Password',
                     style: TextStyle(
                         fontSize: 22,
@@ -183,7 +185,13 @@ class _SignupFormState extends State<SignupForm> {
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Colors.green,
                     ),
-                    child: Text('Sign Up')
+                    child: Text('Sign Up',
+                      style: TextStyle(
+                        color: Colors.black,
+                        fontSize: 20,
+                        fontWeight: 
+                      ),
+                    )
                   ),
 
                 ),

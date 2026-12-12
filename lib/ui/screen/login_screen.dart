@@ -8,7 +8,8 @@ class LoginScreen extends StatelessWidget{
   Widget build(BuildContext context) {
     return Scaffold(
       body: SingleChildScrollView(
-        child: Column(
+        child: Center(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
@@ -33,6 +34,6 @@ class LoginScreen extends StatelessWidget{
             ],
         ),
       ),
-    );
+    ));
   }
 }
