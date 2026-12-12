@@ -1,4 +1,4 @@
-import 'package:finwise_app/widgets/login_form.dart';
+import 'package:finwise_app/ui/widgets/login_form.dart';
 import 'package:flutter/material.dart';
 
 void main() {
