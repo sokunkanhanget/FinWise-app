@@ -6,6 +6,7 @@ void main() {
   runApp( MaterialApp(
     home: Scaffold(
       body: Center(
+        debugShowCheckedModeBanner: false,
         child: WelcomeScreen()
       ),
     ),

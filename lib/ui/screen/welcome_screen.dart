@@ -27,64 +27,65 @@ class WelcomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Column(
-        children: [
-          Image.asset('lib/assets/appLogo.png',
-            width: 650,
-            height: 600,
-          ),
-          SizedBox(height: 15,),
+    return Scaffold(
+      body: Center(
+        child: Column(
+          children: [
+            Image.asset('lib/assets/appLogo.png',
+              width: 650,
+              height: 600,
+            ),
+            SizedBox(height: 15,),
 
-          SizedBox(
-            child: ElevatedButton(
-              onPressed: () => {loginPressed(context)} , 
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.greenAccent,
+            SizedBox(
+              child: ElevatedButton(
+                onPressed: () => loginPressed(context) , 
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.greenAccent,
+                ),
+                child: Text('Log In',
+                  style: TextStyle(
+                    fontSize: 20,
+                    color: Colors.black,
+                    fontWeight: FontWeight.w300,
+                  ),
+                )
               ),
-              child: Text('Log In',
+            ),
+            SizedBox(height: 10,),
+
+            SizedBox(
+              child: ElevatedButton(
+                onPressed: () => signupPressed(context) , 
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.greenAccent[100],
+                ),
+                child: Text('Sign Up',
+                  style: TextStyle(
+                    fontSize: 20,
+                    color: Colors.black,
+                    fontWeight: FontWeight.w300,
+                  ),
+                )
+              ),
+            ),
+            SizedBox(height: 10,),
+
+            TextButton(
+              onPressed: () => forgetPasswordPressed(context), 
+              child: Text('Forgot Password?',
                 style: TextStyle(
-                  fontSize: 20,
+                  fontSize: 16,
                   color: Colors.black,
                   fontWeight: FontWeight.w300,
                 ),
               )
-            ),
-          ),
-          SizedBox(height: 10,),
-
-          SizedBox(
-            child: ElevatedButton(
-              onPressed: () => {signupPressed(context)} , 
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.greenAccent[100],
-              ),
-              child: Text('Sign Up',
-                style: TextStyle(
-                  fontSize: 20,
-                  color: Colors.black,
-                  fontWeight: FontWeight.w300,
-                ),
-              )
-            ),
-          ),
-          SizedBox(height: 10,),
-
-          TextButton(
-            onPressed: () => { forgetPasswordPressed(context) }, 
-            child: Text('Forgot Password?',
-              style: TextStyle(
-                fontSize: 16,
-                color: Colors.black,
-                fontWeight: FontWeight.w300,
-              ),
-            )
-          ),
-          
+            ),          
         ],
+
       ),
 
-    );
+    ));
   }
 
 
