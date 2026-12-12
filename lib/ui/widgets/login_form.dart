@@ -43,8 +43,7 @@ class _LoginFormState extends State<LoginForm> {
   Widget build(BuildContext context) {
 
     return Container(
-        width: 400,
-        height: 500,
+        width: 650,
         child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisAlignment: MainAxisAlignment.start,
@@ -127,7 +126,7 @@ class _LoginFormState extends State<LoginForm> {
                         ElevatedButton(
                             onPressed: loginPressed, 
                             style: ElevatedButton.styleFrom(
-                                backgroundColor: Colors.lightGreen,
+                                backgroundColor: Colors.greenAccent[500],
 
                             ),
                             child: Text('Log In',
@@ -143,9 +142,7 @@ class _LoginFormState extends State<LoginForm> {
                         SizedBox(height: 15,),
 
                         TextButton(
-                            onPressed: () {
-                                forgetPasswordPressed(context);
-                            } , 
+                            onPressed: () => { forgetPasswordPressed(context) }, 
                             child: Text('Forget Password?',
                                 style: TextStyle(
                                     fontSize: 20,
@@ -162,8 +159,8 @@ class _LoginFormState extends State<LoginForm> {
                             width: 200,
                             height: 50,
                             child: ElevatedButton(
-                                onPressed: () {
-                                    signupPressed(context);
+                                onPressed: () => {
+                                    signupPressed(context)
                                 }, 
                                 style: ElevatedButton.styleFrom(
                                     backgroundColor: Colors.grey

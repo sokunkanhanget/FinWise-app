@@ -1,14 +1,16 @@
 import 'package:flutter/material.dart';
-import '../widgets/login_form.dart';
 import '../widgets/signup_form.dart';
 import '../widgets/forgotPassword_form.dart';
+import '../screen/login_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
+
+  const WelcomeScreen({super.key});
 
   void loginPressed(BuildContext context) {
     Navigator.push(
       context,
-      MaterialPageRoute(builder: (context) => const LoginForm()) 
+      MaterialPageRoute(builder: (context) => const LoginScreen()) 
     );
   }
 
@@ -47,12 +49,12 @@ class WelcomeScreen extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 20,
                     color: Colors.black,
-                    fontWeight: FontWeight.w300,
+                    fontWeight: FontWeight.w500,
                   ),
                 )
               ),
             ),
-            SizedBox(height: 10,),
+            SizedBox(height: 14,),
 
             SizedBox(
               child: ElevatedButton(
@@ -64,7 +66,7 @@ class WelcomeScreen extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 20,
                     color: Colors.black,
-                    fontWeight: FontWeight.w300,
+                    fontWeight: FontWeight.w500,
                   ),
                 )
               ),
