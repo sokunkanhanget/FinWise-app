@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/newPassword_form.dart';
 
 class ForgotpasswordForm extends StatefulWidget {
   const ForgotpasswordForm({super.key});
@@ -9,8 +10,12 @@ class ForgotpasswordForm extends StatefulWidget {
 
 class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
 
-  void nextStepPressed() {
-
+  void nextStepPressed(BuildContext context) {
+    print('ok');
+    Navigator.push(
+      context, 
+      MaterialPageRoute(builder: (context) => const NewpasswordForm() ),
+    );
   }
 
   @override
@@ -56,7 +61,7 @@ class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.greenAccent,
               ),
-              onPressed: nextStepPressed, 
+              onPressed: () =>  nextStepPressed(context) , 
               child: Text('Next Step',
                 style: TextStyle(
                   fontSize: 24,
@@ -64,7 +69,7 @@ class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
                 ),
               )
             ),
-          )
+          ),
           
         ],
       ),
