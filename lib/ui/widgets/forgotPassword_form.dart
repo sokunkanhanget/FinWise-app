@@ -27,15 +27,6 @@ class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
           ),
           SizedBox(height: 8,),
 
-          Text('Reset Password?',
-            style: TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.w100,
-              color: Colors.black,
-            ),
-          ),
-          SizedBox(height: 8,),
-
           Text('Enter Email Address',
             style: TextStyle(
               fontSize: 22,
@@ -49,7 +40,7 @@ class _ForgotpasswordFormState extends State<ForgotpasswordForm> {
               hintText: 'example@gmail.com',
 
               filled: true,
-              fillColor: Colors.greenAccent,
+              fillColor: Colors.grey,
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(30),
                 borderSide: BorderSide.none,

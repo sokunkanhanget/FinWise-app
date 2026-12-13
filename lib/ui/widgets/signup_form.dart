@@ -189,7 +189,7 @@ class _SignupFormState extends State<SignupForm> {
                       style: TextStyle(
                         color: Colors.black,
                         fontSize: 20,
-                        fontWeight: 
+                        fontWeight: FontWeight.w500,
                       ),
                     )
                   ),

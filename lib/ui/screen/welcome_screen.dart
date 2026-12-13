@@ -3,6 +3,7 @@ import '../widgets/signup_form.dart';
 import '../widgets/forgotPassword_form.dart';
 import '../screen/login_screen.dart';
 import '../screen/signup_screen.dart';
+import '../screen/forgotPassword_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
 
@@ -24,7 +25,7 @@ class WelcomeScreen extends StatelessWidget {
 
   void forgetPasswordPressed(BuildContext context) {
     Navigator.push(
-      context, MaterialPageRoute(builder: (context) => const ForgotpasswordForm())
+      context, MaterialPageRoute(builder: (context) => const ForgotpasswordScreen())
     );
   }
 
