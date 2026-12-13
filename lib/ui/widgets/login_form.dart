@@ -1,7 +1,10 @@
+import 'package:finwise_app/ui/screen/forgotPassword_screen.dart';
+import 'package:finwise_app/ui/screen/signup_screen.dart';
 import 'package:flutter/material.dart';
 import '../../model/login_request.dart';
 import 'signup_form.dart';
 import 'forgotPassword_form.dart';
+
 
 class LoginForm extends StatefulWidget{
   const LoginForm({super.key});
@@ -17,14 +20,14 @@ class _LoginFormState extends State<LoginForm> {
     bool _isPasswordHidden = true;
 
     void loginPressed() {
-
+      print("Your are successfully log in your existing account.");
     }
 
     void signupPressed(BuildContext context) {
       Navigator.push(
         context, 
         MaterialPageRoute(
-            builder: ((context) => const SignupForm())
+            builder: ((context) => const SignupScreen())
         )
       );
     }
@@ -33,7 +36,7 @@ class _LoginFormState extends State<LoginForm> {
       Navigator.push(
         context, 
         MaterialPageRoute(
-            builder: ((context) => const ForgotpasswordForm())
+            builder: ((context) => const ForgotpasswordScreen())
         )
       );
     }
@@ -142,7 +145,7 @@ class _LoginFormState extends State<LoginForm> {
                         SizedBox(height: 15,),
 
                         TextButton(
-                            onPressed: () => { forgetPasswordPressed(context) }, 
+                            onPressed: () => forgetPasswordPressed(context) , 
                             child: Text('Forget Password?',
                                 style: TextStyle(
                                     fontSize: 20,
@@ -159,9 +162,7 @@ class _LoginFormState extends State<LoginForm> {
                             width: 200,
                             height: 50,
                             child: ElevatedButton(
-                                onPressed: () => {
-                                    signupPressed(context)
-                                }, 
+                                onPressed: () => signupPressed(context) , 
                                 style: ElevatedButton.styleFrom(
                                     backgroundColor: Colors.grey
                                 ),
