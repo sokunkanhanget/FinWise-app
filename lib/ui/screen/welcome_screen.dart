@@ -1,3 +1,4 @@
+import 'package:finwise_app/ui/widgets/app_button_navigation_bar.dart';
 import 'package:flutter/material.dart';
 import '../widgets/signup_form.dart';
 import '../widgets/forgotPassword_form.dart';
@@ -84,7 +85,8 @@ class WelcomeScreen extends StatelessWidget {
                   fontWeight: FontWeight.w300,
                 ),
               )
-            ),          
+            ),   
+
         ],
 
       ),
