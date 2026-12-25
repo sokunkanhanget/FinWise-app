@@ -10,17 +10,36 @@ class HomeScreen extends StatefulWidget{
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  int selectedIndex = 0;
+
+  void onSelectedPressed(int index) {
+    setState(() {
+      selectedIndex = index;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(
+        title: Text('Home',
+          style: TextStyle(
+            color: Colors.black
+          ),
+        ),
+      ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Text('home')
+            Text('home',)
           ],
         ),
+      ),
+      bottomNavigationBar: AppButtonNavigationBar(
+        currentIndex: selectedIndex, 
+        onTap: onSelectedPressed
       ),
     );
   }

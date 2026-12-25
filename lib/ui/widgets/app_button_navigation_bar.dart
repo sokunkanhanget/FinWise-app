@@ -11,8 +11,8 @@ class AppButtonNavigationBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return BottomNavigationBar(
       currentIndex: currentIndex,
+      type: BottomNavigationBarType.fixed,
       onTap: onTap,
-      backgroundColor: Colors.black,
       items: const [
         BottomNavigationBarItem(
           icon: Icon(Icons.home),
@@ -23,7 +23,7 @@ class AppButtonNavigationBar extends StatelessWidget {
           label: "Analysis",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.transfer_within_a_station_rounded),
+          icon: Icon(Icons.currency_exchange),
           label: "Transaction",
         ),
         BottomNavigationBarItem(
@@ -34,9 +34,6 @@ class AppButtonNavigationBar extends StatelessWidget {
           icon: Icon(Icons.person),
           label: "Profile",
         ),
-
-
-
       ]
     );
   }
