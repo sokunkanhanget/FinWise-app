@@ -13,6 +13,20 @@ class _AnalysisState extends State<AnalysisScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(
+        title: Text('Analysis',
+          style: TextStyle(
+            color: Colors.black
+          ),
+        ),
+        
+        actions: [
+          IconButton(
+            onPressed: () {}, 
+            icon: Icon(Icons.notifications)
+          ),
+        ],
+      ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

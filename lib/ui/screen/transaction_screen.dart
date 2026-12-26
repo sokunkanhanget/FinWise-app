@@ -13,6 +13,21 @@ class _TransactionState extends State<TransactionScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(
+        title: Text('Transaction',
+          style: TextStyle(
+            color: Colors.black
+          ),
+        ),
+        
+        actions: [
+          IconButton(
+            onPressed: () {}, 
+            icon: Icon(Icons.notifications)
+          ),
+        ],
+        
+      ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

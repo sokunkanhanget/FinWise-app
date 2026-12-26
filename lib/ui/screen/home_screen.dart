@@ -1,4 +1,5 @@
 import 'package:finwise_app/ui/widgets/app_button_navigation_bar.dart';
+import 'package:finwise_app/ui/widgets/summaryCard.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatefulWidget{
@@ -10,6 +11,7 @@ class HomeScreen extends StatefulWidget{
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+
   int selectedIndex = 0;
 
   void onSelectedPressed(int index) {
@@ -22,18 +24,26 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Home',
+        title: Text('Welcome Back',
           style: TextStyle(
             color: Colors.black
           ),
         ),
+        
+        actions: [
+          IconButton(
+            onPressed: () {}, 
+            icon: Icon(Icons.notifications)
+          ),
+        ],
+        
       ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Text('home',)
+            Summarycard(),
           ],
         ),
       ),
